@@ -1,2 +1,2 @@
 Drop background here!
-accept jpg png gif and mp4
+accept jpg jpeg png gif webp mp4 webm
